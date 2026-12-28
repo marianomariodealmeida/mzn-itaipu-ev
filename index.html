@@ -50,7 +50,7 @@ footer{background:#000;color:#8d8d96;text-align:center;padding:34px 5vw;font-siz
 .energy-num span{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
 .dark .energy-num span{color:#b9b9c2}
 .color-stage{position:relative;border-radius:18px;overflow:hidden;background:var(--gray)}
-.color-stage img{width:100%;display:block;transition:filter .45s ease}
+.color-stage img{width:100%;display:block;}
 .swatches{display:flex;gap:16px;margin-top:28px;flex-wrap:wrap}
 .swatch{width:52px;height:52px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #d8d8de,0 4px 14px rgba(0,0,0,.18);cursor:pointer;padding:0;transition:transform .15s ease}
 .swatch:hover{transform:scale(1.12)}
@@ -159,16 +159,16 @@ footer{background:#000;color:#8d8d96;text-align:center;padding:34px 5vw;font-siz
   <h2>Escolha a sua.</h2>
   <p class="lead">O Vermelho Itaipu é a cor de lançamento, homenagem ao original de 1974. Mas o conceito já nasce com outras cinco cores — toque e veja.</p>
   <div class="color-stage" style="margin-top:40px">
-    <img id="colorCar" src="assets/frente.webp" alt="MZN Itaipu EV na cor selecionada">
+    <img id="colorCar" src="assets/cor-vermelho.webp" alt="MZN Itaipu EV na cor selecionada">
   </div>
   <div class="color-name" id="colorName">Vermelho Itaipu</div>
   <div class="swatches">
-    <button class="swatch active" style="background:#e30613" data-name="Vermelho Itaipu" data-filter="none" aria-label="Vermelho Itaipu"></button>
-    <button class="swatch" style="background:#f26d00" data-name="Laranja Pôr do Sol" data-filter="hue-rotate(28deg)" aria-label="Laranja Pôr do Sol"></button>
-    <button class="swatch" style="background:#f5c400" data-name="Amarelo Sol" data-filter="hue-rotate(48deg) saturate(1.25)" aria-label="Amarelo Sol"></button>
-    <button class="swatch" style="background:#0a8a4a" data-name="Verde Bandeira" data-filter="hue-rotate(105deg)" aria-label="Verde Bandeira"></button>
-    <button class="swatch" style="background:#0057b8" data-name="Azul Atlântico" data-filter="hue-rotate(205deg)" aria-label="Azul Atlântico"></button>
-    <button class="swatch" style="background:#6a1bb0" data-name="Roxo Elétrico" data-filter="hue-rotate(278deg)" aria-label="Roxo Elétrico"></button>
+    <button class="swatch active" style="background:#e30613" data-name="Vermelho Itaipu" data-src="assets/cor-vermelho.webp" aria-label="Vermelho Itaipu"></button>
+    <button class="swatch" style="background:#f26d00" data-name="Laranja Pôr do Sol" data-src="assets/cor-laranja.webp" aria-label="Laranja Pôr do Sol"></button>
+    <button class="swatch" style="background:#f5c400" data-name="Amarelo Sol" data-src="assets/cor-amarelo.webp" aria-label="Amarelo Sol"></button>
+    <button class="swatch" style="background:#0a8a4a" data-name="Verde Bandeira" data-src="assets/cor-verde.webp" aria-label="Verde Bandeira"></button>
+    <button class="swatch" style="background:#0057b8" data-name="Azul Atlântico" data-src="assets/cor-azul.webp" aria-label="Azul Atlântico"></button>
+    <button class="swatch" style="background:#6a1bb0" data-name="Roxo Elétrico" data-src="assets/cor-roxo.webp" aria-label="Roxo Elétrico"></button>
   </div>
 </section>
 
@@ -226,7 +226,7 @@ document.querySelectorAll('.swatch').forEach(function(b){
   b.addEventListener('click',function(){
     document.querySelectorAll('.swatch').forEach(function(x){x.classList.remove('active')});
     b.classList.add('active');
-    document.getElementById('colorCar').style.filter=b.dataset.filter;
+    document.getElementById('colorCar').src=b.dataset.src;
     document.getElementById('colorName').textContent=b.dataset.name;
   });
 });
