@@ -45,6 +45,17 @@ td:last-child{font-weight:700}
 .cta .price{font-size:clamp(34px,5vw,58px);font-weight:800;margin:14px 0}
 .note{font-size:13px;color:#9a9aa3;max-width:760px;margin:26px auto 0;line-height:1.6}
 footer{background:#000;color:#8d8d96;text-align:center;padding:34px 5vw;font-size:14px}
+.energy-num{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
+.energy-num b{display:block;font-size:34px;color:var(--red)}
+.energy-num span{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.dark .energy-num span{color:#b9b9c2}
+.color-stage{position:relative;border-radius:18px;overflow:hidden;background:var(--gray)}
+.color-stage img{width:100%;display:block;transition:filter .45s ease}
+.swatches{display:flex;gap:16px;margin-top:28px;flex-wrap:wrap}
+.swatch{width:52px;height:52px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #d8d8de,0 4px 14px rgba(0,0,0,.18);cursor:pointer;padding:0;transition:transform .15s ease}
+.swatch:hover{transform:scale(1.12)}
+.swatch.active{box-shadow:0 0 0 3px var(--dark),0 4px 14px rgba(0,0,0,.25)}
+.color-name{font-size:22px;font-weight:800;margin-top:22px}
 @media(max-width:820px){.split,.gallery{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}nav{display:none}}
 </style>
 </head>
@@ -52,7 +63,7 @@ footer{background:#000;color:#8d8d96;text-align:center;padding:34px 5vw;font-siz
 <header>
   <div class="logo">MZN</div>
   <nav>
-    <a href="#design">Design</a><a href="#interior">Interior</a><a href="#leveza">Leveza</a><a href="#ficha">Ficha técnica</a>
+    <a href="#design">Design</a><a href="#interior">Interior</a><a href="#leveza">Leveza</a><a href="#energia">Energia</a><a href="#cores">Cores</a><a href="#apoie">Apoie</a><a href="#ficha">Ficha técnica</a>
   </nav>
 </header>
 
@@ -64,13 +75,13 @@ footer{background:#000;color:#8d8d96;text-align:center;padding:34px 5vw;font-siz
   <div class="txt">
     <div class="brand">MZN apresenta</div>
     <h1>Itaipu EV</h1>
-    <p>O elétrico brasileiro voltou. Desde 1974, à frente do seu tempo.</p>
-    <a class="btn" href="#ficha">Conheça o conceito</a>
+    <p>O elétrico brasileiro voltou. Desde 1974, à frente do seu tempo.<br>Agora ele precisa de você para sair do papel.</p>
+    <a class="btn" href="#apoie">Apoie o projeto</a>
   </div>
 </div>
 
 <div class="stats">
-  <div><b>90 km</b><span>Autonomia urbana*</span></div>
+  <div><b>110 km</b><span>Autonomia urbana*</span></div>
   <div><b>45 km/h</b><span>Velocidade máxima</span></div>
   <div><b>6 kW</b><span>Motor elétrico</span></div>
   <div><b>10 kWh</b><span>Bateria</span></div>
@@ -113,6 +124,75 @@ footer{background:#000;color:#8d8d96;text-align:center;padding:34px 5vw;font-siz
   </div>
 </section>
 
+<section id="energia" class="dark">
+  <div class="kicker">Energia</div>
+  <h2>Ele se recarrega<br>freando e no sol.</h2>
+  <p class="lead">Nada de gerador a gasolina: o Itaipu EV recupera energia do próprio movimento e do teto. São duas tecnologias simples, leves e baratas que juntas levam a autonomia urbana de 90 para até 122 km efetivos.</p>
+  <div class="split" style="margin-top:48px">
+    <img src="assets/regen.webp" alt="MZN Itaipu EV freando no semáforo com frenagem regenerativa">
+    <div>
+      <h3 style="font-size:26px;margin-bottom:12px">Frenagem regenerativa</h3>
+      <p class="lead">A cada semáforo, lombada e descida, o motor vira gerador e devolve energia para a bateria em vez de desperdiçá-la em calor nos freios. No anda-e-para da cidade — exatamente onde o Itaipu EV vive — é onde a regeneração mais rende.</p>
+      <div class="energy-num">
+        <div><b>+15–20%</b><span>de autonomia na cidade</span></div>
+        <div><b>110 km</b><span>por carga, estimados*</span></div>
+        <div><b>0 kg</b><span>de peso extra</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="split" style="margin-top:64px">
+    <div>
+      <h3 style="font-size:26px;margin-bottom:12px">Teto solar fotovoltaico</h3>
+      <p class="lead">O teto inteiro é um painel solar flexível de cerca de 250 Wp. Estacionado no trabalho, na igreja ou no mercado, o Itaipu EV recupera carga sozinho — e o painel ainda faz sombra, deixando a cabine mais fresca que um teto de vidro.</p>
+      <div class="energy-num">
+        <div><b>250 Wp</b><span>de painel no teto</span></div>
+        <div><b>8–10 km</b><span>ganhos por dia de sol</span></div>
+        <div><b>~0,8 kWh</b><span>gerados por dia</span></div>
+      </div>
+    </div>
+    <img src="assets/solar.webp" alt="MZN Itaipu EV com painel solar fotovoltaico no teto">
+  </div>
+</section>
+
+<section id="cores">
+  <div class="kicker">Cores</div>
+  <h2>Escolha a sua.</h2>
+  <p class="lead">O Vermelho Itaipu é a cor de lançamento, homenagem ao original de 1974. Mas o conceito já nasce com outras cinco cores — toque e veja.</p>
+  <div class="color-stage" style="margin-top:40px">
+    <img id="colorCar" src="assets/frente.webp" alt="MZN Itaipu EV na cor selecionada">
+  </div>
+  <div class="color-name" id="colorName">Vermelho Itaipu</div>
+  <div class="swatches">
+    <button class="swatch active" style="background:#e30613" data-name="Vermelho Itaipu" data-filter="none" aria-label="Vermelho Itaipu"></button>
+    <button class="swatch" style="background:#f26d00" data-name="Laranja Pôr do Sol" data-filter="hue-rotate(28deg)" aria-label="Laranja Pôr do Sol"></button>
+    <button class="swatch" style="background:#f5c400" data-name="Amarelo Sol" data-filter="hue-rotate(48deg) saturate(1.25)" aria-label="Amarelo Sol"></button>
+    <button class="swatch" style="background:#0a8a4a" data-name="Verde Bandeira" data-filter="hue-rotate(105deg)" aria-label="Verde Bandeira"></button>
+    <button class="swatch" style="background:#0057b8" data-name="Azul Atlântico" data-filter="hue-rotate(205deg)" aria-label="Azul Atlântico"></button>
+    <button class="swatch" style="background:#6a1bb0" data-name="Roxo Elétrico" data-filter="hue-rotate(278deg)" aria-label="Roxo Elétrico"></button>
+  </div>
+</section>
+
+<section id="apoie" class="dark">
+  <div class="kicker">Financiamento coletivo</div>
+  <h2>Ajude o Itaipu EV<br>a sair do papel.</h2>
+  <p class="lead">Este site não vende um carro — ele angaria fundos para construir o primeiro protótipo real do MZN Itaipu EV: um quadriciclo elétrico leve, emplacável, feito no Brasil. A meta cobre engenharia, chassi, carroceria de fibra, motor, bateria, teto solar, inspeção e registro do protótipo.</p>
+  <div class="energy-num">
+    <div><b>R$ 180 mil</b><span>meta da campanha</span></div>
+    <div><b>1</b><span>protótipo rodando e emplacado</span></div>
+    <div><b>100%</b><span>transparência do orçamento</span></div>
+  </div>
+  <div class="cards">
+    <div class="card" style="background:#17171c"><h3 style="color:#fff">R$ 30 — Apoiador</h3><p style="color:#cfcfd6">Seu nome na lista oficial de apoiadores fundadores do projeto e adesivo do Itaipu EV.</p></div>
+    <div class="card" style="background:#17171c"><h3 style="color:#fff">R$ 120 — Fundador</h3><p style="color:#cfcfd6">Camiseta ou pôster de lançamento do Itaipu EV, além do nome na lista de fundadores.</p></div>
+    <div class="card" style="background:#17171c"><h3 style="color:#fff">R$ 350 — Colecionador</h3><p style="color:#cfcfd6">Kit fundador numerado com miniatura do conceito e certificado de apoiador.</p></div>
+    <div class="card" style="background:#17171c"><h3 style="color:#fff">R$ 1.000 — Test-drive</h3><p style="color:#cfcfd6">Volta inaugural no protótipo quando ele ficar pronto e seu nome gravado no veículo.</p></div>
+    <div class="card" style="background:#17171c"><h3 style="color:#fff">R$ 5.000 — Patrocinador</h3><p style="color:#cfcfd6">Sua marca como patrocinadora oficial no site, no protótipo e em todo o material da campanha.</p></div>
+    <div class="card" style="background:#17171c"><h3 style="color:#fff">Transparência</h3><p style="color:#cfcfd6">Orçamento itemizado, atualizações da construção e prestação de contas para todos os apoiadores.</p></div>
+  </div>
+  <p class="lead" style="margin-top:40px">A campanha de financiamento coletivo está em preparação. As recompensas são simbólicas e de experiência — apoiar o projeto não é comprar o veículo, que ainda é um conceito em desenvolvimento.</p>
+  <a class="btn" href="#apoie">Campanha em breve</a>
+</section>
+
 <section id="ficha" style="background:var(--gray)">
   <div class="kicker">Ficha técnica</div>
   <h2>MZN Itaipu EV</h2>
@@ -120,7 +200,9 @@ footer{background:#000;color:#8d8d96;text-align:center;padding:34px 5vw;font-siz
     <tr><td>Categoria</td><td>Quadriciclo leve de cabine fechada (L6-BP)</td></tr>
     <tr><td>Motor</td><td>Elétrico, 6 kW nominais contínuos</td></tr>
     <tr><td>Bateria</td><td>10 kWh</td></tr>
-    <tr><td>Autonomia estimada</td><td>90 km na cidade*</td></tr>
+    <tr><td>Autonomia estimada</td><td>110 km na cidade, com frenagem regenerativa*</td></tr>
+    <tr><td>Frenagem regenerativa</td><td>Recupera energia a cada frenagem urbana</td></tr>
+    <tr><td>Teto solar</td><td>Painel fotovoltaico flexível de ~250 Wp, 8 a 10 km por dia de sol</td></tr>
     <tr><td>Velocidade máxima</td><td>45 km/h</td></tr>
     <tr><td>Recarga</td><td>Tomada comum, cerca de 4 a 5 horas</td></tr>
     <tr><td>Dimensões</td><td>2,65 m × 1,25 m × 1,55 m</td></tr>
@@ -133,11 +215,21 @@ footer{background:#000;color:#8d8d96;text-align:center;padding:34px 5vw;font-siz
 <section class="cta">
   <div class="kicker">MZN Itaipu EV</div>
   <h2>Feito para o bairro.<br>Pronto para a cidade.</h2>
-  <div class="price">Conceito em desenvolvimento</div>
-  <a class="btn" href="#design">Ver de novo</a>
+  <div class="price">Meta: R$ 180 mil para o protótipo</div>
+  <a class="btn" href="#apoie">Quero apoiar</a>
   <p class="note">*Autonomia estimada para o conceito, em uso urbano. O MZN Itaipu EV é um projeto conceitual fictício, criado como homenagem ao Gurgel Itaipu Elétrico de 1974, e não está à venda. Imagens e vídeos gerados por inteligência artificial. Circulação de quadriciclos leves restrita a vias urbanas, conforme a legislação vigente.</p>
 </section>
 
 <footer>© 2026 MZN Itaipu EV feito por MZN Sistems. Todos os direitos reservados.</footer>
+<script>
+document.querySelectorAll('.swatch').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.swatch').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    document.getElementById('colorCar').style.filter=b.dataset.filter;
+    document.getElementById('colorName').textContent=b.dataset.name;
+  });
+});
+</script>
 </body>
 </html>
